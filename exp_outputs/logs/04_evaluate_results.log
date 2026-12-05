@@ -1,0 +1,45 @@
+2026-12-05 15:02:53 | INFO  | === BẮT ĐẦU TỔNG HỢP & ĐÁNH GIÁ KẾT QUẢ (TẬP TEST) ===
+2026-12-05 15:02:53 | INFO  | Nguồn dữ liệu: tier1=exp_outputs\tier1_results.csv | tier2=exp_outputs\tier2_routed_tau085.jsonl | baseline_vlm=exp_outputs\baseline_vlm_full.jsonl
+2026-12-05 15:02:53 | INFO  | Số dòng Tier 1: 600 | Tier 2 (tau=0.85): 381 | Baseline VLM: 600
+2026-12-05 15:02:53 | INFO  | 
+2026-12-05 15:02:53 | INFO  | === KHẢO SÁT PHƯƠNG PHÁP HAI TẦNG THEO NGƯỠNG TAU ===
+2026-12-05 15:02:53 | INFO  | tau    |    Acc |   Prec |    Rec |     F1 |    FPR |   VLM% |    TB ms |  TB tok | TP/TN/FP/FN
+2026-12-05 15:02:53 | INFO  | ------------------------------------------------------------------------------------------------------
+2026-12-05 15:02:53 | INFO  | 0.65   | 97.67% | 97.67% | 97.67% | 97.67% |  2.33% |  32.3% |   1394.5 |   512.8 | 293/293/7/7
+2026-12-05 15:02:53 | INFO  | 0.70   | 97.50% | 97.34% | 97.67% | 97.50% |  2.67% |  33.7% |   1477.1 |   533.9 | 293/292/8/7
+2026-12-05 15:02:53 | INFO  | 0.75   | 97.33% | 97.33% | 97.33% | 97.33% |  2.67% |  35.7% |   1548.8 |   565.6 | 292/292/8/8
+2026-12-05 15:02:53 | INFO  | 0.80   | 96.83% | 96.68% | 97.00% | 96.84% |  3.33% |  44.7% |   1863.2 |   708.2 | 291/290/10/9
+2026-12-05 15:02:53 | INFO  | 0.85   | 88.33% | 90.78% | 85.33% | 87.97% |  8.67% |  63.5% |   2569.3 |  1007.5 | 256/274/26/44 <-- mặc định
+2026-12-05 15:02:53 | INFO  | 
+2026-12-05 15:02:53 | INFO  | === BẢNG SO SÁNH TỔNG THỂ (600 ẢNH) ===
+2026-12-05 15:02:53 | INFO  | Phương pháp                |    Acc |   Prec |    Rec |     F1 |    FPR |   VLM% |    TB ms |  TB tok
+2026-12-05 15:02:53 | INFO  | ------------------------------------------------------------------------------------------------------
+2026-12-05 15:02:53 | INFO  | Baseline 1 (YOLOv8n)       | 96.00% | 95.70% | 96.33% | 96.01% |  4.33% |   0.0% |     89.9 |     0.0
+2026-12-05 15:02:53 | INFO  | Baseline 2 (VLM đơn lẻ)    | 75.00% | 86.06% | 59.67% | 70.47% |  9.67% | 100.0% |   4421.4 |  1586.8
+2026-12-05 15:02:53 | INFO  | Two-Tier (tau=0.85)        | 88.33% | 90.78% | 85.33% | 87.97% |  8.67% |  63.5% |   2569.3 |  1007.5
+2026-12-05 15:02:53 | INFO  | 
+2026-12-05 15:02:53 | INFO  | === TỶ LỆ ĐOÁN ĐÚNG THEO NHÓM (TWO-TIER tau=0.85) ===
+2026-12-05 15:02:53 | INFO  |   approved      : 256/300 ( 85.3%)
+2026-12-05 15:02:53 | INFO  |   messy         : 156/181 ( 86.2%)
+2026-12-05 15:02:53 | INFO  |   conflict      :  19/ 19 (100.0%)
+2026-12-05 15:02:53 | INFO  |   wrong_object  :  70/ 70 (100.0%)
+2026-12-05 15:02:53 | INFO  |   low_light     :  29/ 30 ( 96.7%)
+2026-12-05 15:02:53 | INFO  | 
+2026-12-05 15:02:53 | INFO  | === MẪU PHẢN HỒI XAI TIÊU BIỂU (CHO MỤC 4.5) ===
+2026-12-05 15:02:53 | INFO  | [low_light] IMG_0003 (take_out_trash, ROI=False):
+2026-12-05 15:02:53 | INFO  |   state_analysis: Ảnh chụp góc làm việc trong phòng, quá tối và không chứa đối tượng thùng rác.
+2026-12-05 15:02:53 | INFO  |   feedback      : Ảnh chụp quá tối và chưa đúng khu vực đổ rác rồi bé ơi, bé hãy chụp lại rõ hơn nhé!
+2026-12-05 15:02:53 | INFO  | [messy] IMG_0004 (clean_dishes, ROI=True):
+2026-12-05 15:02:53 | INFO  |   state_analysis: Trong bát vẫn còn đầy thức ăn (khoai tây) chưa được dọn sạch và rửa.
+2026-12-05 15:02:53 | INFO  |   feedback      : Bé ơi, chiếc bát này vẫn còn thức ăn chưa được dọn và rửa sạch. Bé nhớ cất hết thức ăn thừa và rửa sạch bát đĩa nhé!
+2026-12-05 15:02:53 | INFO  | [wrong_object] IMG_0008 (take_out_trash, ROI=False):
+2026-12-05 15:02:53 | INFO  |   state_analysis: Ảnh chụp phòng ngủ thay vì thùng rác, hoàn toàn không liên quan đến nhiệm vụ đổ rác.
+2026-12-05 15:02:53 | INFO  |   feedback      : Bé ơi, hình như bé chụp nhầm ảnh giường ngủ rồi. Hãy chụp ảnh khu vực thùng rác đã được dọn sạch để gửi cho bố mẹ nhé!
+2026-12-05 15:02:53 | INFO  | [approved] IMG_0016 (clean_dishes, ROI=True):
+2026-12-05 15:02:53 | INFO  |   state_analysis: Chiếc đĩa trắng đã được rửa sạch sẽ và không còn vết bẩn.
+2026-12-05 15:02:53 | INFO  |   feedback      : Tuyệt vời! Bé đã rửa chiếc đĩa rất sạch và sáng bóng. Cố gắng phát huy nhé!
+2026-12-05 15:02:53 | INFO  | [conflict] IMG_0056 (clean_dishes, ROI=True):
+2026-12-05 15:02:53 | INFO  |   state_analysis: Ảnh chụp các hộp nhựa và cốc trên dây chuyền tự động, không liên quan đến việc rửa bát đĩa gia đình.
+2026-12-05 15:02:53 | INFO  |   feedback      : Bé ơi, bức ảnh này không phải là khu vực rửa bát đĩa của gia đình mình rồi. Bé hãy chụp lại hình ảnh bồn rửa hoặc giá úp bát đĩa nhé!
+2026-12-05 15:02:53 | INFO  | 
+2026-12-05 15:02:53 | INFO  | === HOÀN TẤT (Tổng thời gian: 0.03s) | Log lưu tại: exp_outputs\logs\04_evaluate_results.log ===
