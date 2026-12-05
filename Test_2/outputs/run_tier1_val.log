@@ -1,0 +1,35 @@
+[2026-12-02 01:28:27] Bắt đầu chạy Tier 1 trên tập validation
+Model: best.pt | Manifest: Test_2\outputs\val_manifest.csv | conf=0.25 | imgsz=640
+Đang chạy YOLOv8n (CPU) trên 200 ảnh validation...
+  Đã xử lý 50/200 ảnh...
+  Đã xử lý 100/200 ảnh...
+  Đã xử lý 150/200 ảnh...
+  Đã xử lý 200/200 ảnh...
+
+Đã lưu kết quả Tầng 1 tại: Test_2\outputs\tier1_val_results.csv
+
+================ BASELINE 1 (VAL): YOLOv8n ĐƠN LẺ (CPU) ================
+TP=94, TN=96, FP=4, FN=6
+Accuracy : 95.00%
+Precision: 95.92%
+Recall   : 94.00%
+F1-score : 94.95%
+FPR      : 4.00%
+Độ trễ TB: 95.76 ms/ảnh
+
+--- Tỷ lệ đoán đúng của YOLOv8n đơn lẻ theo từng nhóm (VAL) ---
+  approved      :  94/100 ( 94.0%)
+  messy         :  56/ 57 ( 98.2%)
+  conflict      :   7/ 10 ( 70.0%)
+  wrong_object  :  24/ 24 (100.0%)
+  low_light     :   9/  9 (100.0%)
+
+================ KHẢO SÁT NGƯỠNG ĐỊNH TUYẾN (VAL) ================
+tau    |   Tầng 1 chốt |    Đẩy Tầng 2 | Acc Tầng 1 | FPR Tầng 1 | Lý do đẩy (0_det / conf / conflict)
+--------------------------------------------------------------------------------------------------
+0.65   | 121 ( 60.5%) |  79 ( 39.5%) |     99.17% |      0.00% |  39 /  10 / 30
+0.70   | 120 ( 60.0%) |  80 ( 40.0%) |     99.17% |      0.00% |  39 /  11 / 30
+0.75   | 116 ( 58.0%) |  84 ( 42.0%) |     99.14% |      0.00% |  39 /  15 / 30
+0.80   |  98 ( 49.0%) | 102 ( 51.0%) |     98.98% |      0.00% |  39 /  33 / 30
+0.85   |  74 ( 37.0%) | 126 ( 63.0%) |     98.65% |      0.00% |  39 /  57 / 30  <-- mức trần đẩy Tier 2
+0.90   |  41 ( 20.5%) | 159 ( 79.5%) |     97.56% |      0.00% |  39 /  90 / 30

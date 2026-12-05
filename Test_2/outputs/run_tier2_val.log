@@ -1,0 +1,139 @@
+
+[2026-12-02 01:36:06] Bắt đầu chạy Tier 2 (VAL)
+Model: gemini-3.5-flash-lite | mode=two_tier | tau_run=0.85 | alpha=0.1 | sleep=1.0s
+Tổng mục tiêu: 126 | Đã xong: 0 | Sẽ chạy: 126
+[  1/126] VAL_0002 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1665 ms
+[  2/126] VAL_0003 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1625 ms
+[  3/126] VAL_0005 (tidy_room     , low_light   ) | ROI=False | gt=0 pred=0 (OK) |   1596 ms
+[  4/126] VAL_0007 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1606 ms
+[  5/126] VAL_0008 (clean_dishes  , messy       ) | ROI=True  | gt=0 pred=1 (SAI) |   1808 ms
+[  6/126] VAL_0009 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1997 ms
+[  7/126] VAL_0012 (tidy_room     , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1876 ms
+[  8/126] VAL_0013 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1916 ms
+[  9/126] VAL_0014 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2114 ms
+[ 10/126] VAL_0015 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1757 ms
+[ 11/126] VAL_0016 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1479 ms
+[ 12/126] VAL_0018 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   1870 ms
+[ 13/126] VAL_0019 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1549 ms
+[ 14/126] VAL_0020 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1494 ms
+[ 15/126] VAL_0022 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=1 (SAI) |   1340 ms
+[ 16/126] VAL_0023 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1384 ms
+    [Lỗi lần 1/8]: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 8.779754202s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '8s'}]}} -> chờ 10s...
+    [Lỗi lần 2/8]: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 58.464360406s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '58s'}]}} -> chờ 20s...
+[ 17/126] VAL_0024 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   2873 ms
+[ 18/126] VAL_0025 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1481 ms
+[ 19/126] VAL_0026 (take_out_trash, low_light   ) | ROI=False | gt=0 pred=0 (OK) |   1724 ms
+[ 20/126] VAL_0027 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1490 ms
+[ 21/126] VAL_0028 (clean_dishes  , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   2227 ms
+[ 22/126] VAL_0029 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1811 ms
+[ 23/126] VAL_0030 (take_out_trash, approved    ) | ROI=False | gt=1 pred=1 (OK) |   3263 ms
+[ 24/126] VAL_0031 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1893 ms
+[ 25/126] VAL_0032 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1721 ms
+[ 26/126] VAL_0034 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1956 ms
+[ 27/126] VAL_0035 (tidy_room     , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1586 ms
+[ 28/126] VAL_0036 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   2001 ms
+[ 29/126] VAL_0038 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1454 ms
+[ 30/126] VAL_0042 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   3131 ms
+[ 31/126] VAL_0043 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1811 ms
+[ 32/126] VAL_0046 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1471 ms
+[ 33/126] VAL_0047 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   2350 ms
+[ 34/126] VAL_0048 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1469 ms
+[ 35/126] VAL_0050 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1579 ms
+[ 36/126] VAL_0051 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   2463 ms
+[ 37/126] VAL_0054 (take_out_trash, messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1960 ms
+    [Lỗi lần 1/8]: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} -> chờ 10s...
+[ 38/126] VAL_0055 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1697 ms
+[ 39/126] VAL_0056 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   1821 ms
+[ 40/126] VAL_0057 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1643 ms
+[ 41/126] VAL_0058 (take_out_trash, messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1767 ms
+[ 42/126] VAL_0059 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   2018 ms
+[ 43/126] VAL_0061 (tidy_room     , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2138 ms
+[ 44/126] VAL_0063 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   2045 ms
+[ 45/126] VAL_0064 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1316 ms
+[ 46/126] VAL_0067 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   2503 ms
+[ 47/126] VAL_0068 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1365 ms
+    [Lỗi lần 1/8]: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 54.989654405s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '54s'}]}} -> chờ 10s...
+[ 48/126] VAL_0069 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   2290 ms
+[ 49/126] VAL_0071 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1486 ms
+[ 50/126] VAL_0072 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2623 ms
+    [Lỗi lần 1/8]: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} -> chờ 10s...
+[ 51/126] VAL_0073 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1222 ms
+[ 52/126] VAL_0074 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   1469 ms
+[ 53/126] VAL_0075 (clean_dishes  , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1880 ms
+[ 54/126] VAL_0079 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=1 (SAI) |   4177 ms
+[ 55/126] VAL_0082 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=1 (SAI) |   3435 ms
+[ 56/126] VAL_0083 (take_out_trash, messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1501 ms
+[ 57/126] VAL_0084 (take_out_trash, messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1787 ms
+[ 58/126] VAL_0086 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1482 ms
+[ 59/126] VAL_0087 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1385 ms
+[ 60/126] VAL_0088 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1970 ms
+[ 61/126] VAL_0089 (tidy_room     , low_light   ) | ROI=False | gt=0 pred=0 (OK) |   1462 ms
+[ 62/126] VAL_0090 (clean_dishes  , low_light   ) | ROI=False | gt=0 pred=0 (OK) |   1870 ms
+[ 63/126] VAL_0091 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1517 ms
+[ 64/126] VAL_0093 (take_out_trash, low_light   ) | ROI=False | gt=0 pred=0 (OK) |   2063 ms
+[ 65/126] VAL_0096 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=1 (SAI) |   1872 ms
+[ 66/126] VAL_0097 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   2042 ms
+[ 67/126] VAL_0098 (clean_dishes  , low_light   ) | ROI=False | gt=0 pred=0 (OK) |   2004 ms
+[ 68/126] VAL_0100 (tidy_room     , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2274 ms
+[ 69/126] VAL_0101 (tidy_room     , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1642 ms
+[ 70/126] VAL_0104 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2946 ms
+[ 71/126] VAL_0106 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   3981 ms
+[ 72/126] VAL_0107 (take_out_trash, messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1614 ms
+[ 73/126] VAL_0108 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=1 (SAI) |   2527 ms
+[ 74/126] VAL_0111 (clean_dishes  , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   2220 ms
+[ 75/126] VAL_0112 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=1 (SAI) |   1786 ms
+[ 76/126] VAL_0113 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1764 ms
+[ 77/126] VAL_0116 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1947 ms
+[ 78/126] VAL_0118 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1554 ms
+[ 79/126] VAL_0119 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   2171 ms
+    [Lỗi lần 1/8]: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 54.632022379s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '54s'}]}} -> chờ 10s...
+[ 80/126] VAL_0121 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1679 ms
+[ 81/126] VAL_0122 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1431 ms
+[ 82/126] VAL_0123 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   1905 ms
+[ 83/126] VAL_0125 (tidy_room     , approved    ) | ROI=False | gt=1 pred=1 (OK) |   1813 ms
+[ 84/126] VAL_0126 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   2117 ms
+[ 85/126] VAL_0127 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1466 ms
+[ 86/126] VAL_0128 (tidy_room     , messy       ) | ROI=False | gt=0 pred=0 (OK) |   1638 ms
+[ 87/126] VAL_0131 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1532 ms
+[ 88/126] VAL_0132 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1445 ms
+[ 89/126] VAL_0138 (take_out_trash, approved    ) | ROI=False | gt=1 pred=1 (OK) |   1420 ms
+[ 90/126] VAL_0139 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1856 ms
+[ 91/126] VAL_0142 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1294 ms
+[ 92/126] VAL_0143 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1469 ms
+[ 93/126] VAL_0144 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1874 ms
+[ 94/126] VAL_0145 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   1500 ms
+    [Lỗi lần 1/8]: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 4.579959381s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '4s'}]}} -> chờ 10s...
+[ 95/126] VAL_0146 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1973 ms
+[ 96/126] VAL_0147 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   2165 ms
+[ 97/126] VAL_0150 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2242 ms
+[ 98/126] VAL_0151 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1329 ms
+[ 99/126] VAL_0152 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=1 (SAI) |   1452 ms
+[100/126] VAL_0153 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1600 ms
+[101/126] VAL_0154 (take_out_trash, wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1992 ms
+[102/126] VAL_0157 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1839 ms
+[103/126] VAL_0158 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   4089 ms
+[104/126] VAL_0159 (take_out_trash, low_light   ) | ROI=False | gt=0 pred=0 (OK) |   2011 ms
+[105/126] VAL_0161 (tidy_room     , messy       ) | ROI=False | gt=0 pred=0 (OK) |   2265 ms
+[106/126] VAL_0163 (tidy_room     , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1499 ms
+[107/126] VAL_0164 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1585 ms
+[108/126] VAL_0165 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1888 ms
+[109/126] VAL_0166 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1599 ms
+[110/126] VAL_0170 (clean_dishes  , wrong_object) | ROI=False | gt=0 pred=0 (OK) |   1758 ms
+[111/126] VAL_0172 (clean_dishes  , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1378 ms
+[112/126] VAL_0173 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=1 (SAI) |   1562 ms
+    [Lỗi lần 1/8]: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1.981508281s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '1s'}]}} -> chờ 10s...
+[113/126] VAL_0176 (tidy_room     , low_light   ) | ROI=False | gt=0 pred=0 (OK) |   1814 ms
+[114/126] VAL_0178 (clean_dishes  , low_light   ) | ROI=False | gt=0 pred=0 (OK) |   2255 ms
+[115/126] VAL_0179 (tidy_room     , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1287 ms
+[116/126] VAL_0181 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=0 (SAI) |   1629 ms
+[117/126] VAL_0182 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2008 ms
+[118/126] VAL_0185 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   2010 ms
+[119/126] VAL_0188 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1451 ms
+[120/126] VAL_0189 (clean_dishes  , conflict    ) | ROI=True  | gt=0 pred=0 (OK) |   1342 ms
+[121/126] VAL_0190 (clean_dishes  , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1763 ms
+[122/126] VAL_0191 (tidy_room     , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1291 ms
+[123/126] VAL_0192 (take_out_trash, approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1521 ms
+[124/126] VAL_0193 (clean_dishes  , messy       ) | ROI=True  | gt=0 pred=0 (OK) |   1317 ms
+[125/126] VAL_0197 (take_out_trash, approved    ) | ROI=False | gt=1 pred=1 (OK) |   1580 ms
+[126/126] VAL_0200 (clean_dishes  , approved    ) | ROI=True  | gt=1 pred=1 (OK) |   1857 ms
+[2026-12-02 01:43:43] Hoàn tất! Kết quả lưu tại: Test_2\outputs\tier2_val_routed_tau085.jsonl

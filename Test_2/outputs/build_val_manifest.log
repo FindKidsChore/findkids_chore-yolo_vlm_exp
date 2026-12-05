@@ -1,0 +1,24 @@
+[2026-12-02 01:22:25] Bắt đầu tạo val_manifest.csv (SEED=42)
+Nguồn ảnh: merged_dataset\valid\images
+Tổng số ảnh quét được trong valid/: 2658
+Kích thước pool trong valid/: dish_pos=181, dish_neg=500, dish_conf=314, trash_pos=360, trash_neg=58, room_pos=17, room_neg=69, other=1159
+
+Đã tạo thành công: Test_2\outputs\val_manifest.csv (Tổng: 200 ảnh)
+Theo ground_truth: {1: 100, 0: 100}
+Theo group       : {'approved': 100, 'low_light': 9, 'messy': 57, 'conflict': 10, 'wrong_object': 24}
+Theo task        : {'take_out_trash': 66, 'clean_dishes': 104, 'tidy_room': 30}
+
+Chi tiết (task, ground_truth, group):
+  clean_dishes    | gt=0 | conflict      :  10
+  clean_dishes    | gt=0 | low_light     :   3
+  clean_dishes    | gt=0 | messy         :  40
+  clean_dishes    | gt=0 | wrong_object  :   8
+  clean_dishes    | gt=1 | approved      :  43
+  take_out_trash  | gt=0 | low_light     :   3
+  take_out_trash  | gt=0 | messy         :   5
+  take_out_trash  | gt=0 | wrong_object  :   8
+  take_out_trash  | gt=1 | approved      :  50
+  tidy_room       | gt=0 | low_light     :   3
+  tidy_room       | gt=0 | messy         :  12
+  tidy_room       | gt=0 | wrong_object  :   8
+  tidy_room       | gt=1 | approved      :   7
